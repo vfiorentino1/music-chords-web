@@ -1,10 +1,10 @@
-Bm        F#m
+Bm        F#m
   Todo parece estar
-Em             D          F#
+Em                    D          F#
   Queriendo cerrar una herida
 Bm         F#m
   Lejos de abandonar
-Em           D       F#
+Em                   D       F#
   Cerca de una despedida
 
 Bm            F#m
@@ -32,11 +32,11 @@ Solo me quiero sentar a esperar
 
 [Refrão]
 
-                 Em           A       D     
+                 Em           A          D
 Que saltes al vacío y que no vuelvas nunca
-               Em      G       F#                 
-Y que toda tu vida te mate la culpa de 
-           Em               Bm
+ G              Em      G       F#
+Y que toda tu vida te mate la culpa de
+           Em          F#        Bm
 Haberme robado una parte del alma
 G                          F#
 Y es lo que a vos te hace falta
@@ -47,18 +47,18 @@ Alejarte de acá
 
  Bm      F#m
 Vos querés enseñar
- Em            D      F#
+ Em                 D      F#
 Pero te faltan ideas
  Bm          F#m
 Vos sabés señalar
- Em          D      F#
+ Em                   D      F#
 Pero esperá que te vean
  Bm        F#m
 No quiero más
  Bm      F#m
 Verte pasar
- Bm       G                   
-Solo me quiero sentar 
+ Bm       G
+Solo me quiero sentar
        F#    F#4
 A esperar y rogar
 
@@ -66,9 +66,9 @@ A esperar y rogar
 
                  Em           A       D     G
 Que saltes al vacío y que no vuelvas nunca
-               Em      G       F#                 
-Y que toda tu vida te mate la culpa de 
-           Em       A        Bm
+               Em      G       F#
+Y que toda tu vida te mate la culpa de
+           Em        F#        Bm
 Haberme robado una parte del alma
 G                          F#
 Y es lo que a vos te hace falta
@@ -77,9 +77,9 @@ Alejarte de acá
 
                  Em           A       D     G
 Que saltes al vacío y que no vuelvas nunca
-               Em      G       F#                 
-Y que toda tu vida te mate la culpa de 
-           Em       A        Bm
+               Em      G       F#
+Y que toda tu vida te mate la culpa de
+           Em        F#        Bm
 Haberme robado una parte del alma
 G                          F#
 Y es lo que a vos te hace falta
