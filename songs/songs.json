@@ -2470,5 +2470,12 @@
     "artist": "Margarita",
     "key": "G",
     "file": "es/margarita/mucho-poquito-o-nada.md"
+  },
+  {
+    "id": "es-es-sumo-noche-de-paz",
+    "title": "Noche de paz",
+    "artist": "Sumo",
+    "key": "C",
+    "file": "es/sumo/noche-de-paz.md"
   }
 ]
