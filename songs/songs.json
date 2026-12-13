@@ -2484,5 +2484,12 @@
     "artist": "4 Pesos de Propina",
     "key": "Bm",
     "file": "es/4-pesos-de-propina/mi-revolucion.md"
+  },
+  {
+    "id": "en-audioslave-be-yourself",
+    "title": "Be Yourself",
+    "artist": "Audioslave",
+    "key": "Bm",
+    "file": "en/audioslave/be-yourself.md"
   }
 ]
