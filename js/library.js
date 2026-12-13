@@ -40,7 +40,7 @@ function render(items, searching = false) {
   }).join('');
 }
 
-fetch('songs/songs.json?v=21', { cache: 'no-store' })
+fetch(`songs/songs.json?v=${Date.now()}`, { cache: 'no-store' })
   .then(r => { if (!r.ok) throw new Error('catalog'); return r.json(); })
   .then(data => {
     songs = data;
