@@ -2477,5 +2477,12 @@
     "artist": "Sumo",
     "key": "C",
     "file": "es/sumo/noche-de-paz.md"
+  },
+  {
+    "id": "es-4-pesos-de-propina-mi-revolucion",
+    "title": "Mi revolución",
+    "artist": "4 Pesos de Propina",
+    "key": "Bm",
+    "file": "es/4-pesos-de-propina/mi-revolucion.md"
   }
 ]
