@@ -1,4 +1,8 @@
-F#                    C#
+Tono: F#
+
+Intro: F#     G#m            Bbm     B     C# (2x)
+
+F#                    C#
 Hay algo que ya no puedo contener
              D#m                      B
 me tira un sueño y no le puedo contestar.
@@ -91,3 +95,9 @@ F#       G#m            Bbm      B      C#
 Va a descubrir porque ahora no quiero pensar
 F#       G#m            Bbm      B      C#
 y me va a reprimir la locura apunto de empezar
+
+REFRÃO
+
+SOLO
+
+REFRÃO
