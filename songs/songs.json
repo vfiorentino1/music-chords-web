@@ -2491,5 +2491,12 @@
     "artist": "Audioslave",
     "key": "Bm",
     "file": "en/audioslave/be-yourself.md"
+  },
+  {
+    "id": "es-tan-bionica-loca",
+    "title": "Loca",
+    "artist": "Tan Biónica",
+    "key": "A",
+    "file": "es/tan-bionica/loca.md"
   }
 ]
