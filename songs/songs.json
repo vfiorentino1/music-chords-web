@@ -2498,5 +2498,103 @@
     "artist": "Tan Biónica",
     "key": "A",
     "file": "es/tan-bionica/loca.md"
+  },
+  {
+    "id": "es-no-te-va-gustar-a-las-nueve",
+    "file": "es/no-te-va-gustar/a-las-nueve.md",
+    "artist": "No Te Va Gustar",
+    "title": "A las nueve",
+    "key": "D"
+  },
+  {
+    "id": "es-alberto-wolf-amor-profundo",
+    "file": "es/alberto-wolf/amor-profundo.md",
+    "artist": "Alberto Wolf",
+    "title": "Amor profundo",
+    "key": "Dm"
+  },
+  {
+    "id": "es-los-piojos-como-ali",
+    "file": "es/los-piojos/como-ali.md",
+    "artist": "Los Piojos",
+    "title": "Como Alí",
+    "key": "A"
+  },
+  {
+    "id": "es-los-abuelos-de-la-nada-costumbres-argentinas",
+    "file": "es/los-abuelos-de-la-nada/costumbres-argentinas.md",
+    "artist": "Los Abuelos de la Nada",
+    "title": "Costumbres argentinas",
+    "key": "A"
+  },
+  {
+    "id": "es-la-vela-el-huracan",
+    "file": "es/la-vela/el-huracan.md",
+    "artist": "La Vela Puerca",
+    "title": "El huracán",
+    "key": "Am"
+  },
+  {
+    "id": "es-la-renga-el-revelde",
+    "file": "es/la-renga/el-revelde.md",
+    "artist": "La Renga",
+    "title": "El revelde",
+    "key": "E"
+  },
+  {
+    "id": "es-los-abuelos-de-la-nada-mil-horas",
+    "file": "es/los-abuelos-de-la-nada/mil-horas.md",
+    "artist": "Los Abuelos de la Nada",
+    "title": "Mil horas",
+    "key": "Gm"
+  },
+  {
+    "id": "es-ruben-rada-mi-pais",
+    "file": "es/ruben-rada/mi-pais.md",
+    "artist": "Ruben Rada",
+    "title": "Mi país",
+    "key": "G"
+  },
+  {
+    "id": "es-attaque-77-no-me-arrepiento-de-este-amor",
+    "file": "es/attaque-77/no-me-arrepiento-de-este-amor.md",
+    "artist": "Attaque 77",
+    "title": "No me arrepiento de este amor",
+    "key": "Gm"
+  },
+  {
+    "id": "es-intoxicados-nunca-quise",
+    "file": "es/intoxicados/nunca-quise.md",
+    "artist": "Intoxicados",
+    "title": "Nunca quise",
+    "key": "A"
+  },
+  {
+    "id": "es-silvio-rodriguez-ojala",
+    "file": "es/silvio-rodriguez/ojala.md",
+    "artist": "Silvio Rodríguez",
+    "title": "Ojalá",
+    "key": "Dm"
+  },
+  {
+    "id": "es-sui-generis-rasguna-las-piedras",
+    "file": "es/sui-generis/rasguna-las-piedras.md",
+    "artist": "Sui Generis",
+    "title": "Rasguña las piedras",
+    "key": "G"
+  },
+  {
+    "id": "es-los-fabulosos-cadillacs-vasos-vacios",
+    "file": "es/los-fabulosos-cadillacs/vasos-vacios.md",
+    "artist": "Los Fabulosos Cadillacs",
+    "title": "Vasos vacíos",
+    "key": "G"
+  },
+  {
+    "id": "en-los-pericos-waitin",
+    "file": "en/los-pericos/waitin.md",
+    "artist": "Los Pericos",
+    "title": "Waitin'",
+    "key": "Eb"
   }
 ]
