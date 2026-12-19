@@ -2596,5 +2596,12 @@
     "artist": "Los Pericos",
     "title": "Waitin'",
     "key": "Eb"
+  },
+  {
+    "id": "en-johnny-cash-banks-of-the-ohio",
+    "file": "en/johnny-cash/banks-of-the-ohio.md",
+    "artist": "Johnny Cash",
+    "title": "Banks of the Ohio",
+    "key": "G"
   }
 ]
