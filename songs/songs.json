@@ -2624,5 +2624,12 @@
     "artist": "Metallica",
     "title": "Mama Said",
     "key": "Dm"
+  },
+  {
+    "id": "en-metallica-until-it-sleeps",
+    "file": "en/metallica/until-it-sleeps.md",
+    "artist": "Metallica",
+    "title": "Until It Sleeps",
+    "key": "Am"
   }
 ]
