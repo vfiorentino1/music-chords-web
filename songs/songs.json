@@ -2645,5 +2645,47 @@
     "artist": "Slipknot",
     "title": "Duality",
     "key": "Bm"
+  },
+  {
+    "id": "en-acdc-the-jack",
+    "file": "en/acdc/the-jack.md",
+    "artist": "AC/DC",
+    "title": "The Jack",
+    "key": "E"
+  },
+  {
+    "id": "en-nirvana-where-did-you-sleep-last-night",
+    "file": "en/nirvana/where-did-you-sleep-last-night.md",
+    "artist": "Nirvana",
+    "title": "Where Did You Sleep Last Night",
+    "key": "E"
+  },
+  {
+    "id": "en-metallica-fade-to-black",
+    "file": "en/metallica/fade-to-black.md",
+    "artist": "Metallica",
+    "title": "Fade to Black",
+    "key": "Bm / Am"
+  },
+  {
+    "id": "en-rolling-stones-paint-it-black",
+    "file": "en/rolling-stones/paint-it-black.md",
+    "artist": "The Rolling Stones",
+    "title": "Paint It Black",
+    "key": "Dm"
+  },
+  {
+    "id": "en-the-doors-light-my-fire",
+    "file": "en/the-doors/light-my-fire.md",
+    "artist": "The Doors",
+    "title": "Light My Fire",
+    "key": "Am"
+  },
+  {
+    "id": "en-johnny-cash-hurt",
+    "file": "en/johnny-cash/hurt.md",
+    "artist": "Johnny Cash",
+    "title": "Hurt",
+    "key": "Am"
   }
 ]
