@@ -2631,5 +2631,12 @@
     "artist": "Metallica",
     "title": "Until It Sleeps",
     "key": "Am"
+  },
+  {
+    "id": "en-metallica-turn-the-page",
+    "file": "en/metallica/turn-the-page.md",
+    "artist": "Metallica",
+    "title": "Turn the Page",
+    "key": "Em"
   }
 ]
