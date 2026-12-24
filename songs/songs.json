@@ -2638,5 +2638,12 @@
     "artist": "Metallica",
     "title": "Turn the Page",
     "key": "Em"
+  },
+  {
+    "id": "en-slipknot-duality",
+    "file": "en/slipknot/duality.md",
+    "artist": "Slipknot",
+    "title": "Duality",
+    "key": "Bm"
   }
 ]
