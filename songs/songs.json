@@ -2617,5 +2617,12 @@
     "artist": "Slipknot",
     "title": "Snuff (Capo 2)",
     "key": "F#m"
+  },
+  {
+    "id": "en-metallica-mama-said",
+    "file": "en/metallica/mama-said.md",
+    "artist": "Metallica",
+    "title": "Mama Said",
+    "key": "Dm"
   }
 ]
