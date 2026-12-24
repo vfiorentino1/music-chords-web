@@ -2610,5 +2610,12 @@
     "artist": "Slipknot",
     "title": "Snuff",
     "key": "Am"
+  },
+  {
+    "id": "en-slipknot-snuff-capo-2",
+    "file": "en/slipknot/snuff-capo-2.md",
+    "artist": "Slipknot",
+    "title": "Snuff (Capo 2)",
+    "key": "F#m"
   }
 ]
