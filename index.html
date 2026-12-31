@@ -5,13 +5,16 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#111111">
   <title>Mi Cancionero</title>
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=8">
 </head>
 <body class="library-page">
   <main class="library-shell">
     <h1>🎸 Mi Cancionero</h1>
     <p class="subtitle">Letras y acordes</p>
-    <p><a href="chords.html" style="display:inline-block;padding:10px 14px;border-radius:10px;background:#18324a;color:white;text-decoration:none">🎸 Acordes de guitarra</a></p>
+    <nav class="library-actions" aria-label="Secciones del cancionero">
+      <a class="library-action" href="chords.html">🎸 Acordes de guitarra</a>
+      <a class="library-action library-action-primary" href="reuniones.html">Lista reuniones</a>
+    </nav>
     <input id="search" class="search" type="search" placeholder="Buscar canción o artista..." autocomplete="off">
     <div id="songList" class="song-list"><p>Cargando biblioteca...</p></div>
   </main>
